@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Círculo 3D", "Círculo 3D.csproj", "{60940D6A-7AC3-37D0-C7FD-FD7100B6ABBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{60940D6A-7AC3-37D0-C7FD-FD7100B6ABBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60940D6A-7AC3-37D0-C7FD-FD7100B6ABBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60940D6A-7AC3-37D0-C7FD-FD7100B6ABBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60940D6A-7AC3-37D0-C7FD-FD7100B6ABBF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A90FD20F-FADF-402A-B7D7-8FC8BC248CF4}
+	EndGlobalSection
+EndGlobal

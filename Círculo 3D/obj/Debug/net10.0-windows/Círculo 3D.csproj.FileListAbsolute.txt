@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\bin\Debug\net10.0-windows\Círculo 3D.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\bin\Debug\net10.0-windows\Círculo 3D.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\bin\Debug\net10.0-windows\Círculo 3D.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\bin\Debug\net10.0-windows\Círculo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\bin\Debug\net10.0-windows\Círculo 3D.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\refint\Círculo 3D.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\Círculo 3D.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Círculo 3D\obj\Debug\net10.0-windows\ref\Círculo 3D.dll
